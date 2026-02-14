@@ -1,0 +1,13 @@
+.form-control {
+  display: block;
+  width: 100%;
+}
+.btn {
+  display: inline-block;
+  background-color: rgb(123, 103, 101);
+  color:aliceblue;
+
+}
+.btn:hover {
+  background-color: rgb(204, 198, 195);
+}

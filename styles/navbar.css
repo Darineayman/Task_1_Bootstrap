@@ -1,0 +1,15 @@
+.custom-navbar {
+  background-color: rgb(204, 198, 195);
+}
+.text-style{
+  color: rgb(123, 103, 101);
+}
+.link-style{
+  color: rgb(255, 255, 255);
+}
+.link-style:hover{
+  color: rgb(91, 75, 74);
+}
+.card-link{
+  color: rgb(139, 57, 50);
+}

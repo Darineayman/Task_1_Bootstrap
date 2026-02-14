@@ -1,0 +1,28 @@
+.coupon {
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  background: white;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.coupon:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.coupon-left {
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.coupon-code {
+  display: inline-block;
+  border: 2px dashed currentColor;
+  padding: 6px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+}

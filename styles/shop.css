@@ -1,0 +1,65 @@
+.breadcrumb-section {
+  padding: 10px 0;
+  background-color: rgba(255, 255, 255, 0.8); /* optional light background */
+}
+
+.breadcrumb {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.breadcrumb-link {
+  text-decoration: none;
+  color: rgb(123, 103, 101); /* your brand color */
+  transition: color 0.3s;
+}
+
+.breadcrumb-link:hover {
+  color: rgb(204, 198, 195); /* hover color */
+}
+
+.breadcrumb-separator {
+  color: gray;
+}
+
+.breadcrumb-current {
+  color: rgb(204, 198, 195); 
+  font-weight: bold;
+}
+
+
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center content horizontally */
+  margin-top: 20px;
+}
+#cards {
+  margin-top: 150px;
+  margin-bottom: 150px;
+}
+.card img {
+  max-height: 40%; /* take 40% of the card height */
+  max-width: 80%;
+  display: block;
+  margin: 0 auto; /* center image horizontally */
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.button-style{
+  background-color: rgb(123, 103, 101);
+  color: rgb(204, 198, 195);
+  border-color: rgb(112, 105, 101);
+}
+
